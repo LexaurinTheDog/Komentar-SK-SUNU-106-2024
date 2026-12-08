@@ -138,9 +138,9 @@ Podľa odseku 1 je predpokladom spoluzodpovednosť osoby za porušenie na zákla
 
 Odsek 2 viaže hornú hranicu pokuty na desaťnásobok mesačného priemeru celkových príjmov osoby od správcu za predchádzajúci kalendárny rok; ak osoba poberala príjmy len časť roka, priemer sa počíta z tejto časti. Zákon tak volí individualizovanú hranicu, ktorá zohľadňuje ekonomické postavenie osoby. Pri určení konkrétnej výšky sa uplatnia kritériá podľa § 29 ods. 3.
 
-Posledná veta odseku 2 spája s pokutou personálny následok: ak sa osoba právoplatným uložením pokuty stala nedôveryhodnou (napríklad podľa § 6 ods. 8 písm. e), ak pokuta presahuje 50 % zákonného maxima), správca ju musí bezodkladne odvolať z funkcie. Ponechanie takejto osoby vo funkcii by bolo porušením podľa § 26 ods. 1 písm. f) a mohlo by viesť k opatreniu podľa § 25 ods. 1 písm. c).
+Posledná veta odseku 2 spája s pokutou personálny následok: ak sa osoba právoplatným uložením pokuty stala nedôveryhodnou podľa § 6 ods. 8, správca ju musí bezodkladne odvolať z funkcie. Treba pritom upozorniť, že § 6 ods. 8 písm. e) sa viaže na pokutu vyššiu ako 50 % sumy podľa § 26 ods. 2 (teda nad 100 000 eur), nie na hranicu podľa § 27 ods. 2; či pokuta uložená podľa § 27 sama osebe vedie k nedôveryhodnosti, treba posúdiť podľa jednotlivých písmen § 6 ods. 8. Ponechanie takejto osoby vo funkcii by bolo porušením podľa § 26 ods. 1 písm. f) a mohlo by viesť k opatreniu podľa § 25 ods. 1 písm. c).
 
-Príklad: Konateľ správcu, ktorý poberal mesačne v priemere 4 000 eur, zodpovedal za nastavenie agresívnych postupov vymáhania. Národná banka Slovenska mu môže uložiť pokutu najviac 40 000 eur; ak by prekročila polovicu zákonného maxima, správca by ho musel odvolať.
+Príklad: Konateľ správcu, ktorý poberal mesačne v priemere 4 000 eur, zodpovedal za nastavenie agresívnych postupov vymáhania. Národná banka Slovenska mu môže uložiť pokutu najviac 40 000 eur; ak by sa právoplatným uložením pokuty stal nedôveryhodnou osobou podľa § 6 ods. 8, správca by ho musel bezodkladne odvolať.
 
 ### § 28
 
